@@ -14,6 +14,9 @@
     --accent-strong: #007acc;
     --accent-soft: #e5f6fb;
     --secondary: #4a7f8d;
+    --award-bg: #fff5d8;
+    --award-border: #e7cb7b;
+    --award-text: #765400;
     --border: #e0e0e0;
     --border-soft: #dfe3e8;
     --divider: #cfd4da;
@@ -38,6 +41,9 @@ body.dark-mode {
     --accent-strong: #78d6ea;
     --accent-soft: #18252d;
     --secondary: #73ccdf;
+    --award-bg: #302817;
+    --award-border: #68572f;
+    --award-text: #f0d17b;
     --border: #252c34;
     --border-soft: #303842;
     --divider: #303842;
@@ -527,13 +533,17 @@ a:focus-visible {
 }
 
 .award {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
     padding: 2px 6px;
-    border-radius: 3px;
-    background: var(--accent-soft);
-    color: var(--accent);
+    border: 1px solid var(--award-border);
+    border-radius: 4px;
+    background: var(--award-bg);
+    color: var(--award-text);
     font-size: 11px;
     font-weight: 700;
+    line-height: 1.4;
 }
 
 /* Programs and experience */
